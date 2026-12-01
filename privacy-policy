@@ -1,233 +1,118 @@
-# Hawking Union — Privacy Policy
+# VOID — Privacy Policy
 
-**Last Updated: August 16, 2026**
+**Last Updated: December 1, 2026**
 
-This Privacy Policy explains how **Hawking Union** ("Hawking Union", the "Bot", the "Service", "we", "us", or "our") collects, processes, stores, uses, and protects information when users interact with the Hawking Union Discord bot.
+This Privacy Policy explains how **VOID** (formerly "Hawking Union"; the "Bot", the "Service", "we", "us", or "our") collects, processes, stores, uses, and protects information when users interact with the VOID Discord bot, the VOID Kick bot, and their web panel at [hawkingunion.space](https://hawkingunion.space).
 
-Hawking Union is a free Discord bot designed to provide moderation, information, server management, and related functionality to Discord communities.
+VOID is developed and operated by **Tunahan Asma ("Hawking")**, Türkiye, who is the data controller for the processing described here.
 
-We believe users should understand what information is processed and why. This Privacy Policy therefore describes the types of information Hawking Union may process, the purposes for which that information is used, and the choices available to users.
+VOID is a free bot that provides moderation, logging, community, leveling, automation, announcement, and server management features to Discord communities.
 
 ## 1. Information We Process
 
-Hawking Union may receive, process, and store information made available through Discord and its API.
+VOID receives information through Discord's (and, for the Kick bot, Kick's) platform and API. Depending on which features a server enables, this may include:
 
-Based on the functionality currently provided by Hawking Union, this may include:
+### 1.1 Account identifiers
+Discord username, display name, user ID, and avatar (or the information needed to display it).
 
-### 1.1 Discord Username
+### 1.2 Message content (temporary)
+When logging features are enabled, the content of messages sent in the server (text, attachment links, stickers, embeds) is kept in a **temporary cache for at most 7 days** so that deleted or edited messages can be shown in the server's log channels. This cache is held in memory and is cleared when the Bot restarts. Messages posted to a server's log channels remain there under that server's control.
 
-We may process and store your Discord username.
+### 1.3 Server activity and feature data
+Depending on the enabled modules: moderation records (warnings, bans, timeouts, case numbers and reasons), leveling/XP and leaderboard statistics, economy game balances, tickets and form submissions, giveaway entries, reminders, birthdays, poll votes, suggestions, and similar data needed for the feature to work.
 
-This information may be used to identify or display users within Hawking Union's moderation and informational features.
+### 1.4 Server settings
+Configuration chosen by server administrators (channels, roles, module settings) and a record of which administrator changed which setting in the web panel.
 
-### 1.2 Discord User ID
+### 1.5 Web panel login
+When you sign in to the web panel with Discord, we use Discord OAuth2 with the `identify` and `guilds` scopes to learn who you are and which servers you can manage. A session is stored so you stay signed in. We never see or store your Discord password.
 
-We may process and store your unique Discord user ID.
+### 1.6 Kick bot
+For channels using the VOID Kick bot: Kick usernames, chat messages processed for commands and moderation, and channel/stream information.
 
-Discord user IDs are used because usernames and display names may change over time, while a user ID provides a more reliable way for the Bot to associate stored information with the correct Discord account.
+**Never provide your Discord password or authentication token to VOID or through Bot commands.**
 
-### 1.3 Discord Profile Picture
+## 2. Purposes of Processing
 
-We may process or store your Discord profile picture, avatar URL, avatar identifier, or information necessary to retrieve and display your current Discord avatar.
+Information is processed only where reasonably necessary to:
 
-This information may be used where Hawking Union displays user information or provides features that require a user's Discord profile appearance.
+* Provide the features a server has enabled (moderation, logs, leveling, tickets, games, announcements, etc.);
+* Identify users and display relevant account information;
+* Let administrators configure the Bot through the web panel;
+* Prevent abuse, spam, raids, and security incidents;
+* Troubleshoot technical problems;
+* Respond to privacy and support requests.
 
-## 2. How Information Is Obtained
+We do not use this information for unrelated purposes.
 
-Most information processed by Hawking Union is provided through Discord's systems and API when:
+## 3. Storage and Retention
 
-* A user interacts with the Bot;
-* A command involving a user is executed;
-* A moderation feature is used;
-* A server administrator configures the Bot;
-* The Bot needs Discord account information to perform a requested function;
-* Discord provides information necessary for the Bot's normal operation.
+Data is stored in the Bot's database on servers used to operate the Service.
 
-Hawking Union does not require users to manually provide passwords or Discord authentication credentials to the Bot.
+* **Message cache:** at most 7 days, in memory.
+* **Database backups:** taken automatically and kept for about 14 days.
+* **Feature data and settings:** kept while the feature is in use in that server, or until deletion is requested.
 
-**Never provide your Discord password or authentication token to Hawking Union or through Bot commands.**
+Information that is no longer needed is deleted or anonymized. Verified deletion requests are handled within a reasonable period.
 
-## 3. Purposes of Processing
+## 4. Sharing of Information
 
-Information may be processed where reasonably necessary to provide and maintain Hawking Union.
+VOID does **not sell, rent, or share user information for advertising**.
 
-This may include:
+Information may only be disclosed:
 
-* Identifying Discord users;
-* Providing moderation functionality;
-* Providing informational commands;
-* Maintaining necessary moderation or server-related records;
-* Displaying relevant Discord account information;
-* Maintaining Bot functionality;
-* Preventing abuse or misuse;
-* Protecting the security and integrity of the Service;
-* Troubleshooting technical problems;
-* Responding to legitimate privacy or support requests.
+* To hosting or infrastructure providers needed to run the Service;
+* Where required by applicable law, court order, or other valid legal process;
+* Where reasonably necessary to protect the security of VOID or its users, or to investigate abuse.
 
-We do not intend to use information collected through Hawking Union for unrelated purposes without updating this Privacy Policy where required.
+## 5. Advertising
 
-## 4. Storage of Information
+VOID does not use user information for targeted advertising and does not sell profiles or identifiers to advertisers.
 
-Certain information processed by Hawking Union is stored in a database or other storage systems used by the Service.
+## 6. Data Security
 
-Stored information may include Discord usernames, Discord user IDs, and profile picture or avatar-related information.
+We use reasonable technical and organizational measures to protect stored information against unauthorized access, disclosure, loss, or misuse. No online service can be guaranteed to be completely secure.
 
-The exact information stored may depend on which Hawking Union features are used.
+## 7. Discord, Kick and Third Parties
 
-## 5. Data Retention
+VOID operates on the Discord and Kick platforms. Discord and Kick process information under their own policies, which we do not control.
 
-We aim to retain information only for as long as reasonably necessary for the purposes described in this Privacy Policy.
+VOID is not affiliated with, endorsed by, or sponsored by Discord Inc. or Kick.
 
-Retention periods may depend on:
+## 8. Your Rights and Requests
 
-* The type of information;
-* The feature for which the information was collected;
-* Whether the information remains necessary for moderation or server functionality;
-* Security and abuse-prevention requirements;
-* Legal obligations;
-* Legitimate deletion requests.
+Depending on where you live, applicable law (including Türkiye's Personal Data Protection Law No. 6698 "KVKK" and, where applicable, the EU GDPR) may give you the right to:
 
-Information that is no longer reasonably necessary may be deleted or anonymized.
-
-Where technically and legally possible, verified deletion requests will be processed within a reasonable period.
-
-## 6. Sharing of Information
-
-Hawking Union does **not sell or rent Discord user information for advertising purposes**.
-
-Information may be disclosed only where reasonably necessary, including:
-
-* To infrastructure or hosting providers necessary to operate the Service;
-* To technical service providers necessary for storage or functionality;
-* Where required by applicable law, regulation, court order, or other valid legal process;
-* Where reasonably necessary to protect the security, rights, or integrity of Hawking Union or its users;
-* In connection with investigating abuse, fraud, or security incidents where permitted by law.
-
-Service providers should only receive information necessary to perform their relevant technical function.
-
-## 7. Advertising
-
-Hawking Union does not currently use stored Discord user information for targeted advertising.
-
-We do not currently sell user profiles or Discord identifiers to advertisers.
-
-If these practices materially change in the future, this Privacy Policy will be updated as required.
-
-## 8. Data Security
-
-We take reasonable technical and organizational measures intended to protect stored information against:
-
-* Unauthorized access;
-* Unauthorized disclosure;
-* Accidental loss;
-* Improper modification;
-* Destruction;
-* Misuse.
-
-However, no online service, network, database, or electronic storage system can be guaranteed to be completely secure.
-
-Users should also protect their own Discord accounts and should never share passwords, authentication tokens, or other sensitive credentials with unauthorized parties.
-
-## 9. Discord and Third-Party Processing
-
-Hawking Union operates using Discord's platform and API.
-
-Discord independently processes information according to its own privacy practices and policies.
-
-Hawking Union does not control how Discord independently collects, stores, or processes information through Discord's own services.
-
-Users should review Discord's applicable policies if they want additional information about Discord's own data practices.
-
-Hawking Union is not affiliated with or endorsed by Discord Inc. unless explicitly stated otherwise.
-
-## 10. Data Access and Deletion Requests
-
-You may contact us to request information regarding personal data associated with you that is stored by Hawking Union.
-
-You may also request deletion of eligible stored information.
-
-Requests can be submitted to:
-
-**[tuna.asma@outlook.com](mailto:tuna.asma@outlook.com)**
-
-To protect users from unauthorized deletion requests, we may request reasonable information necessary to verify that the requester controls or is associated with the relevant Discord account.
-
-For example, you may be asked to provide your Discord user ID or perform another reasonable verification step.
-
-We will attempt to process legitimate requests within a reasonable period, subject to applicable law and technical limitations.
-
-## 11. Server Removal
-
-Removing Hawking Union from a Discord server may stop future processing associated with Bot activity in that server, but it does not necessarily result in immediate deletion of all previously stored information.
-
-Where applicable, users or server administrators may contact us to request deletion of eligible stored information.
-
-Certain information may need to be retained temporarily where reasonably necessary for security, abuse prevention, dispute resolution, or legal compliance.
-
-## 12. Children's Privacy
-
-Hawking Union is not intended to circumvent Discord's minimum age requirements.
-
-Users must satisfy Discord's applicable age requirements to use Discord and services operating through Discord.
-
-If we become aware that information has been improperly collected from a person who is not legally eligible to use the Service, we may take reasonable steps to delete the relevant information where required.
-
-A parent or legal guardian with a legitimate privacy concern may contact us using the email address provided below.
-
-## 13. International Processing
-
-Depending on the hosting infrastructure used by Hawking Union and Discord, information may be processed or stored in countries other than the country in which a user resides.
-
-Where required by applicable law, reasonable measures will be taken regarding international transfers of personal information.
-
-## 14. User Rights
-
-Depending on your country or region, applicable privacy law may provide you with certain rights regarding personal information.
-
-These may include rights to:
-
-* Request access to personal information;
-* Request correction of inaccurate information;
-* Request deletion of eligible information;
+* Access the personal data we hold about you;
+* Correct inaccurate data;
+* Request deletion of eligible data;
 * Object to or restrict certain processing;
-* Request information regarding how personal information is processed;
-* Exercise other rights provided by applicable privacy law.
+* Learn how your data is processed.
 
-The availability and scope of these rights depend on applicable law and the circumstances of the processing.
+Send requests to **[tuna.asma@outlook.com](mailto:tuna.asma@outlook.com)**. Including your Discord user ID helps us find the relevant records. We may ask for a reasonable verification step to confirm you control the account.
 
-Requests may be submitted to **[tuna.asma@outlook.com](mailto:tuna.asma@outlook.com)**.
+## 9. Server Removal
 
-## 15. Legal Requirements
+Removing VOID from a server stops future processing for that server. Previously stored data is not necessarily deleted immediately; server owners may request deletion by email.
 
-We may retain, preserve, or disclose information when reasonably necessary to comply with applicable law, valid legal process, or enforceable governmental requests.
+## 10. Children's Privacy
 
-Where permitted, we may also process information when reasonably necessary to protect the security and integrity of Hawking Union, investigate abuse, or defend legal rights.
+Users must meet Discord's (and Kick's) minimum age requirements. If we learn that data was collected from someone not eligible to use the Service, we will delete it where required. Parents or guardians may contact us at the email below.
 
-## 16. Changes to This Privacy Policy
+## 11. International Processing
 
-Hawking Union may evolve over time, and this Privacy Policy may be updated accordingly.
+Depending on the infrastructure used by VOID, Discord, and Kick, information may be processed in countries other than your own.
 
-Updates may be made due to:
+## 12. Changes to This Privacy Policy
 
-* New Bot functionality;
-* Changes in stored information;
-* Changes to Discord's platform;
-* Infrastructure changes;
-* Security requirements;
-* Legal or regulatory requirements.
+This policy may be updated when features, data practices, platforms, or legal requirements change. The **"Last Updated"** date above will be revised.
 
-When this Privacy Policy is updated, the **"Last Updated"** date at the top of this document will be revised.
+## 13. Contact
 
-We encourage users and server administrators to periodically review the current version of this Privacy Policy.
-
-## 17. Contact
-
-For privacy questions, data requests, deletion requests, or other concerns regarding Hawking Union, please contact:
-
+**Tunahan Asma ("Hawking")** — Türkiye
 **Email:** [tuna.asma@outlook.com](mailto:tuna.asma@outlook.com)
-
-When submitting a data-related request, including your Discord user ID may help us identify the relevant records. Do not send your Discord password or authentication token.
+**Website:** [hawkingunion.space](https://hawkingunion.space)
 
 ---
 
-© 2026 Hawking Union. All rights reserved.
+© 2026 Tunahan Asma (Hawking) — VOID™. All rights reserved.
